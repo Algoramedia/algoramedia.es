@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-EEciQHS71FoJE9Lvl10vruRFu2w63sPq9azBzMBqCz4=' https://connect.facebook.net; style-src 'self'; img-src 'self' data: https://www.facebook.com; font-src 'self'; connect-src https://xjrioswyfzxbxtyxpcgq.supabase.co https://www.facebook.com https://connect.facebook.net; base-uri 'none'; form-action 'none'">
+<title>Informe gratis de tus redes | Algora Media</title>
+<link rel="canonical" href="https://algoramedia.es/informe/">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:title" content="Informe gratis de tus redes"><meta property="og:description" content="Pide información y te regalamos el informe de las redes de tu despacho. Solo para los 10 primeros registros."><meta property="og:image" content="https://algoramedia.es/informe/og.jpg"><meta property="og:url" content="https://algoramedia.es/informe/"><meta property="og:type" content="website"><meta property="og:locale" content="es_ES">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Pide información y te regalamos el informe de las redes de tu despacho. Para abogados y asesorías de Sevilla.">
+<meta name="theme-color" content="#0e1420">
+<meta name="robots" content="noindex">
+<link rel="preload" as="image" href="hero-movil.webp" media="(max-width:639px)">
+<link rel="preload" as="image" href="hero-ancho.webp" media="(min-width:640px)">
+<link rel="icon" type="image/svg+xml" href="icono.svg">
+<link rel="preload" href="montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+
+<section class="hero">
+  <div class="escena" id="escena" role="img" aria-label="Un móvil con la persiana bajada y un cartel colgado: Cerrado. Última publicación, hace 7 meses."><i class="a"></i><i class="b"></i><i class="v"><i class="c"></i></i></div>
+  <script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.getElementById('escena').style.setProperty('--p',.92)</script>
+  <div class="dentro">
+    <div class="arriba"><img src="logo.svg" width="170" height="40" alt="Algora Media"><span>Abogados y asesorías de Sevilla</span></div>
+    <div class="titular">
+      <h1>Tu despacho,<br>abierto.<br>Tus redes,<br><em>cerradas.</em></h1>
+      <p class="ve">Y quien te busca, lo ve.</p>
+    </div>
+
+    <form class="tarjeta" id="pide" novalidate><div>
+      <div id="cabeza">
+        <h2 id="titulo">Informe <b>gratis</b> de tus redes</h2>
+        <p class="oferta" id="oferta">De regalo al pedir información. <b>Solo para los 10 primeros registros.</b></p>
+        <div class="barra" aria-hidden="true"><i id="barra"></i></div>
+      </div>
+
+      <fieldset data-paso="ig">
+        <label class="preg" for="ig">¿Cuál es el Instagram de tu despacho?</label>
+        <div class="campo"><span aria-hidden="true">@</span><input id="ig" type="text" placeholder="tudespacho" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="90" aria-describedby="ig-e"></div>
+        <p class="error" id="ig-e" role="alert" hidden>Escribe solo tu usuario, por ejemplo: tudespacho</p>
+        <button class="btn" type="button" data-ir="ig">Siguiente</button>
+        <button class="suave" type="button" id="notengo">No tengo Instagram</button>
+      </fieldset>
+
+      <fieldset data-paso="despacho" hidden>
+        <label class="preg" for="despacho">¿Cómo se llama tu despacho?</label>
+        <p class="pista">Así miro qué sale cuando alguien te busca.</p>
+        <div class="campo"><input id="despacho" type="text" autocomplete="organization" enterkeyhint="next" maxlength="80" aria-describedby="despacho-e"></div>
+        <p class="error" id="despacho-e" role="alert" hidden>Escribe el nombre de tu despacho</p>
+        <button class="btn" type="button" data-ir="despacho">Siguiente</button>
+      </fieldset>
+
+      <fieldset data-paso="quien" hidden>
+        <legend tabindex="-1">¿Quién lleva hoy tus redes?</legend>
+        <div class="ops" data-campo="quien"><button type="button">Nadie</button><button type="button">Yo, cuando puedo</button><button type="button">Alguien del equipo</button><button type="button">Otra agencia</button></div>
+      </fieldset>
+
+      <fieldset data-paso="tamano" hidden>
+        <legend tabindex="-1">¿Trabajas solo o con más gente?</legend>
+        <div class="ops tres" data-campo="tamano"><button type="button">Trabajo solo</button><button type="button">Somos dos o tres</button><button type="button">Somos más</button></div>
+      </fieldset>
+
+      <fieldset data-paso="datos" hidden>
+        <legend tabindex="-1">¿A dónde te lo envío?</legend>
+        <div class="dato"><label for="nombre">Tu nombre</label><div class="campo"><input id="nombre" type="text" autocomplete="name" enterkeyhint="next" maxlength="100" aria-describedby="nombre-e"></div><p class="error" id="nombre-e" role="alert" hidden>Escribe tu nombre</p></div>
+        <div class="dato"><label for="correo">Tu correo</label><div class="campo"><input id="correo" type="email" inputmode="email" autocomplete="email" enterkeyhint="next" maxlength="75" aria-describedby="correo-e"></div><p class="error" id="correo-e" role="alert" hidden>Revisa el correo: ahí te llega el informe</p></div>
+        <div class="dato"><label for="telefono">Tu teléfono</label><div class="campo"><input id="telefono" type="tel" inputmode="tel" autocomplete="tel" enterkeyhint="done" maxlength="20" aria-describedby="telefono-e"></div><p class="error" id="telefono-e" role="alert" hidden>Revisa el teléfono: son nueve cifras</p></div>
+        <input id="web" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" class="nada">
+        <label class="acepto"><input id="acepta" type="checkbox"><span>Podéis usar estos datos para enviarme el informe y llamarme. Más en <a href="https://www.algoramedia.es/privacidad">privacidad</a>.</span></label>
+        <p class="error" id="acepta-e" role="alert" hidden>Marca la casilla para poder enviártelo</p>
+        <button class="btn" type="submit" id="enviar">Enviar y recibir mi informe gratis</button>
+        <p class="error" id="fallo" role="alert" hidden></p>
+        <p class="nota">Te llamo yo, Andrés, para enseñártelo. Sin compromiso.</p>
+        <details class="capa"><summary>Qué hago con tus datos</summary><p>Los guarda Algora Media (Andrés Algora) para preparar tu informe, enviártelo por correo y llamarte. Son tu Instagram o el nombre de tu despacho, tu nombre, tu correo y tu teléfono. No los vendo ni los cedo, y los borro como mucho a los dos años, o antes si me lo pides en admin@algoramedia.es.</p></details>
+      </fieldset>
+
+      <div class="hecho" data-paso="hecho" hidden>
+        <h3 tabindex="-1">Hecho, <span id="h-nombre"></span>. Persiana arriba.</h3>
+        <p><span id="h-que"></span> <strong id="h-cual"></strong>. Te llamo al <strong id="h-tel"></strong> y el informe te llega a <strong id="h-correo"></strong>.</p>
+        <p>Te llamaré desde el <strong>656 39 80 14</strong>. Guárdalo y sabrás que soy yo.</p>
+        <div class="mide" id="mide" hidden>
+          <div id="mide-que"><p><b>Una cosa más, si quieres.</b> ¿Le digo a Meta que este anuncio te ha servido? Así se lo enseña a más despachos.</p>
+          <div class="sino"><button type="button" data-mide="no">No</button><button type="button" data-mide="si">Sí</button></div>
+          <details class="capa"><summary>Qué recibe Meta</summary><p>Que has visto esta página, que has pedido el informe y qué anuncio pulsaste. Nunca tu nombre, tu correo, tu teléfono ni tu Instagram. Para saberlo, Meta guarda en tu navegador dos cookies, _fbp y _fbc, que duran 90 días. Puedes borrarlas cuando quieras en los ajustes del navegador.</p></details></div>
+          <p id="mide-fin" tabindex="-1" hidden>Apuntado. Gracias.</p>
+        </div>
+      </div>
+
+      <div class="pie" id="pie"><button type="button" id="atras" hidden>Atrás</button><span id="ayuda">Contesta y sube la persiana</span><span id="cuenta">Paso 1 de 4</span></div>
+      <noscript><p class="nota">Para pedirlo sin formulario, escribe a admin@algoramedia.es</p></noscript>
+    </div></form>
+  </div>
+</section>
+
+<section class="papel"><div class="dentro llega">
+  <div><div class="hojas"><img src="informe-2.webp" width="620" height="877" loading="lazy" alt=""><img src="informe-1.webp" width="620" height="877" loading="lazy" alt="Primera hoja de un informe de ejemplo: lo que se ve desde fuera, lo que ya tienes a favor y un arreglo para hoy"></div><p class="mues">Informe de ejemplo</p></div>
+  <div><h2>Esto es lo que te llega</h2>
+  <ul class="lista" id="lista"></ul></div>
+</div></section>
+
+<section class="caso"><div class="dentro">
+  <div><h2><span id="cuantas">Unos 5 millones</span> de visualizaciones desde octubre</h2>
+  <p><b>Expediente 360</b> es un abogado de Sevilla que empezó de cero hace tres meses. Es lo que suma hoy entre todas sus redes, con más de 110.000 me gusta.</p>
+  <p><b>El Funcionario</b>, que trabaja en prisiones, pasó de 40.000 con su primer vídeo.</p>
+  <p class="chico">Su tema interesa a mucha gente. El tuyo puede tener otro público, y eso también te lo digo en el informe.</p></div>
+  <div class="reels" id="casos"></div>
+</div></section>
+
+<section class="papel dudas"><div class="dentro">
+  <h2>Lo que suelen preguntar</h2>
+  <div id="dudas"></div>
+</div></section>
+
+<section class="fin"><div class="dentro">
+  <h2>Sube la persiana</h2>
+  <a class="btn" href="#pide" data-sube>Quiero mi informe gratis</a>
+</div></section>
+</main>
+
+<footer class="abajo"><div class="dentro"><span>Algora Media, Sevilla</span><a href="https://www.algoramedia.es/aviso-legal">Aviso legal</a><a href="https://www.algoramedia.es/privacidad">Privacidad</a><span>admin@algoramedia.es</span></div></footer>
+<div class="fija" id="fija"><a class="btn" href="#pide" data-sube>Quiero mi informe gratis</a></div>
+
+<script src="guion.js"></script>
+</body>
+</html>
