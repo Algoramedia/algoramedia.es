@@ -31,6 +31,8 @@ if (!QUEDAN) {
   document.querySelectorAll('[data-sube]').forEach((a) => { a.textContent = 'Pedir información'; });
 }
 
+/* Une el «sí» del final con su registro. Sirve una vez y media hora. */
+const VALE = crypto.randomUUID?.() || '';
 const inicio = Date.now(), url = new URLSearchParams(location.search), corta = (t, n) => (t || '').trim().slice(0, n);
 const origen = { campana: corta(url.get('utm_campaign'), 80), anuncio: corta(url.get('utm_content'), 80), termino: corta(url.get('utm_term'), 80), pagina: 'informe' };
 /* Cuenta visitas y quién empieza, por anuncio. Sin cookies y sin identificar a nadie. */
@@ -48,7 +50,11 @@ const avisa = () => {
   const s = document.createElement('script'); s.async = true; s.src = 'https://connect.facebook.net/es_ES/fbevents.js'; document.head.append(s);
 };
 document.querySelectorAll('[data-mide]').forEach((b) => b.addEventListener('click', () => {
-  if (b.dataset.mide === 'si') avisa();
+  if (b.dataset.mide === 'si') {
+    avisa();
+    const clic = url.get('fbclid') || '';
+    if (!VISTA_PREVIA && VALE && /^[\w-]{10,500}$/.test(clic)) fetch(CONTACTO, { method: 'POST', keepalive: true, body: JSON.stringify({ que: 'medir', vale: VALE, fbclid: clic }) }).catch(() => {});
+  }
   $('mide-que').hidden = true; $('mide-fin').hidden = false; $('mide-fin').focus({ preventScroll: true });
 }));
 const N = { ig: 1, despacho: 2, quien: 2, tamano: 3, datos: 4 };
@@ -107,7 +113,7 @@ $('pide').addEventListener('submit', async (e) => {
   const b = $('enviar'), antes = b.textContent; b.disabled = true; b.textContent = 'Enviando…'; $('fallo').hidden = true;
   let estado = 0;
   try {
-    estado = await envia({ nombre: nombre.slice(0, 98 - correo.length) + ' ' + correo, telefono, oficio: corta('Informe gratis: ' + (d.ig ? '@' + d.ig : d.despacho), 80), quien: d.tiene ? d.quien : 'No tiene Instagram', tamano: d.tamano, acepta: true, web: $('web').value, tardo: Date.now() - inicio, ...origen });
+    estado = await envia({ nombre: nombre.slice(0, 98 - correo.length) + ' ' + correo, telefono, oficio: corta('Informe gratis: ' + (d.ig ? '@' + d.ig : d.despacho), 80), quien: d.tiene ? d.quien : 'No tiene Instagram', tamano: d.tamano, acepta: true, web: $('web').value, vale: VALE, tardo: Date.now() - inicio, ...origen });
   } catch { /* sin conexión: se avisa abajo */ }
   b.disabled = false; b.textContent = antes;
   if (estado !== 200) {
